@@ -14,31 +14,45 @@
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="site-header"><div class="header-inner"><a class="brand" href="index.html"><img src="icon.png" alt="" width="44" height="44">The Bridge Room</a><nav class="nav" aria-label="Main navigation"><a href="index.html">Home</a><a href="support.html">Support</a><a href="privacy.html" aria-current="page">Privacy</a></nav></div></header>
-<section class="page-header"><div><p class="eyebrow">The Bridge Room</p><h1>Privacy policy</h1><p class="date">Updated October 12, 2026</p></div></section>
+<section class="page-header"><div><p class="eyebrow">The Bridge Room</p><h1>Privacy policy</h1><p class="date">Version 1.26 · December 21, 2026</p></div></section>
 <main id="main">
-<p>This notice describes the native The Bridge Room app for iPhone and iPad. It covers the app’s local storage, nearby multiplayer and sharing features.</p>
-<h2>Solo play and accounts</h2>
-<p>Solo games and bot analysis run on your device. You do not need an account, and the app has no central game server. The current app does not include advertising or analytics SDKs and does not automatically upload your deals or gameplay to the developer.</p>
-<h2>Information stored on your device</h2>
-<ul><li><strong>Saved deals and preferences:</strong> The solo deal library and settings are stored locally so they remain available after you reopen the app. Saved deals include the cards, deal name and other deal settings you choose.</li><li><strong>Your player name:</strong> The nearby name you enter is saved for future visits. You can change it on the nearby welcome screen; clearing the field removes the saved name.</li><li><strong>Connection information:</strong> The app creates a random local player identifier and keeps a small cache of table and seat credentials in the device’s Keychain to reconnect to a reserved seat. Up to eight seat credentials are retained, with older entries replaced as new ones are saved.</li><li><strong>Current games:</strong> Active hands, undo history and session scores are held in memory. They are not saved as a recoverable game after the table closes or the app is terminated.</li></ul>
-<p>The app does not provide automatic cloud sync for the deal library. Device or system backups are managed separately by iOS and your settings.</p>
-<h2>Nearby multiplayer</h2>
-<p>With Local Network permission and Wi-Fi enabled, nearby devices discover and connect directly to a host. The host’s chosen name and available seat identifiers are advertised so nearby players can find the table. Use a nickname if you do not want to display your real name.</p>
-<p>Joining a table exchanges your player name, connection identity and game actions with the host. The host holds the full deal and sends each guest the game information that their seat is permitted to see. This includes player names, the auction, played cards, scores, their own hand and exposed hands permitted by the game rules. All four original hands are revealed to the table after a board finishes. Nearby connections are encrypted.</p>
-<p>Seat PINs are for casual games with people you trust. Give each PIN only to its intended player. The app does not prevent participants from taking screenshots or otherwise recording information they can see. Nearby play does not send the game through a developer-operated server.</p>
-<h2>Sharing and importing</h2>
-<p>When you choose to share a seat PIN, deal or library, the app opens the iOS share sheet. You choose the destination and recipient. A deal file includes all four hands, deal settings and saved metadata, such as its name. A library export includes the saved deals in that library. Share only information you intend to give to the recipient.</p>
-<p>Files you import are read to add deals to your local library. Copies you export or send remain wherever you or the recipient saves them. The privacy practices of Messages, Files, email or another selected service apply to that service.</p>
-<h2>Support email and external services</h2>
-<p>If you email support, your email address and anything you include are sent through your email provider and received at the support address. Include only the details needed to explain the issue. Contact <a href="mailto:artful.skates_4j@icloud.com">artful.skates_4j@icloud.com</a> about support correspondence or privacy questions.</p>
-<p>App Store and TestFlight services, system backups and external websites are provided separately by Apple or their respective operators. Their own privacy practices apply. Opening an external reference link leaves the bundled game content.</p>
-<h2>Your choices</h2>
-<p>You can edit or clear your nearby name, remove saved deals from the library, and choose whether to export or share files. You can disable Local Network access for The Bridge Room in iOS Settings; solo play remains available. Export a library backup before deleting local data you want to keep.</p>
-<p>Removing the app removes its ordinary local app data, but iOS Keychain items can persist separately. Reconnect credentials are device-only and are not a cloud account or a saved game. This app currently has no separate button to erase the Keychain credential cache. Contact support with questions about local data or credentials.</p>
-<h2>This support website</h2>
-<p>These public support and privacy pages are hosted by GitHub Pages. GitHub may process technical information, such as your IP address and request details, when you visit this site. GitHub’s handling of that information is described in the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-privacy-statement">GitHub Privacy Statement</a>. This website does not use analytics scripts, advertising or contact forms.</p>
-<h2>Changes to this notice</h2>
-<p>This notice may change as the app’s features or data handling change. The date above identifies the current version.</p>
+<p>Monadroit Solutions Inc. provides The Bridge Room for iPhone and iPad. This policy covers the app and this support site. You can play solo or nearby without creating an account. Solo games and bot analysis run on your device. Multiplayer games exchange information with other players. Online matches use Apple’s Game Center.</p>
+<p>We do not operate a game server or automatically receive your deals or match history. The app has no advertising or third-party analytics SDKs. You can <a href="#controls">manage local data</a> or <a href="#contact">contact us</a> about privacy.</p>
+
+<h2>What does the app save on your device?</h2>
+<ul>
+<li><strong>Solo play.</strong> The app saves the current deal, bids, plays, Undo steps, pause state, scores and bot comparison so you can resume. The save changes as you play. Preferences are also stored locally.</li>
+<li><strong>History and saved deals.</strong> History lets you review the bids and cards played at your table and the comparison table. A deal you save to the local library includes all four hands, its title, dealer, vulnerability and any preset contract. The library does not sync automatically between devices.</li>
+<li><strong>Nearby recovery.</strong> The host’s device saves the full deal, actions, scores, names, player identifiers, seat assignments and information needed to admit and reconnect players. The app uses iOS file protection and excludes the nearby host’s recovery folder from device backups. Other app data may be included in backups according to your settings.</li>
+<li><strong>Returning guests.</strong> The app saves your nearby name, a random local player identifier and a reference to the table you can return to. A limited number of credentials for reserved seats are stored in the device’s Keychain. These let a guest reconnect to the host without entering a PIN again.</li>
+</ul>
+
+<h2>What can other players see?</h2>
+<p>The host’s device holds the full deal. Each guest gets a view for their seat, including player names, the auction, played cards and scores. Dummy’s cards become visible after the opening lead. At that point, a player seated as dummy can also see declarer’s hand. Everyone can review all four hands when the board ends. Other participants can save or record what they see.</p>
+<p>For nearby play, the app uses Local Network access and Wi-Fi to discover hosts and connect directly. Devices nearby can see the host’s chosen name and table information. Joining exchanges your name, local player identifier, connection credentials and game actions with the host over an encrypted connection. Use a nickname if you prefer. Everyone joining the same table uses one shared four-digit PIN. Give it only to your intended guests.</p>
+
+<h2>Game Center and SharePlay</h2>
+<p>On the Home screen the app prepares to receive Game Center invitations and checks sign-in status. Game Center supplies display names and player identifiers that the app uses to match people, assign seats, send game updates and recognize returning players. Your display name is visible to other players. Signing out or changing Game Center accounts ends your participation in the active match.</p>
+<p>With SharePlay, FaceTime handles the call and Game Center handles the match. The Bridge Room does not record the call. Apple processes information about its services, including game activity and who you play with. Read <a href="https://www.apple.com/legal/privacy/data/en/game-center/">Game Center &amp; Privacy</a> and <a href="https://www.apple.com/legal/privacy/data/en/face-time/">FaceTime &amp; Privacy</a> for Apple’s practices and settings.</p>
+
+<h2 id="controls">How can I manage or delete data?</h2>
+<p>After six hours without activity, nearby and Game Center tables close. This limits when you can return to a table. It does not guarantee that every device erases its recovery files or reconnect credentials at that moment. Saved deals, exported replays and other players’ copies are separate.</p>
+<ul>
+<li>Clear <strong>Your name</strong> on the nearby setup screen to remove the saved name preference. An existing table may still show the earlier name. You can turn off Local Network access in Settings and keep playing solo.</li>
+<li>For a nearby host, <strong>Home</strong> pauses play. Using <strong>Leave</strong> and successfully closing the table removes the host’s saved recovery file. A guest leaving clears the automatic return to that table. A reserved seat credential can remain in the Keychain.</li>
+<li><strong>Reset scores</strong> clears scores and keeps the current board. <strong>Remove</strong> in the deal library deletes the selected entry. Do not rely on either control to clear History, other saved games or previously shared files.</li>
+<li>To remove ordinary local app data, first export any deals you want to keep, then use <strong>Delete App</strong> on that device. <a href="https://support.apple.com/en-us/108429">Offloading keeps documents and data</a>. Keychain credentials may survive deletion. Manage backups, Apple service records and exported files separately.</li>
+</ul>
+
+<h2>What happens when I share a file?</h2>
+<p>You choose where to send a deal, replay, library backup or invitation. A deal includes all four hands. A replay can reveal the auction and card play, and a library backup includes all saved deals. Review files before sharing. Importing a deal adds it to the local library. Copies stay with the recipients and services you choose. Delete your own exports where you saved them.</p>
+
+<h2 id="contact">Support, diagnostics and privacy requests</h2>
+<p>Connection details can include app and system versions, connection status, message counts, errors and elapsed times. Copying details puts them on the clipboard. If you email us, we receive your address, message and anything you attach. Share only what is needed to investigate. Contact <a href="mailto:artful.skates_4j@icloud.com">artful.skates_4j@icloud.com</a> to ask a privacy question or request deletion of a support message. We cannot remotely erase files on players’ devices.</p>
+<p>Depending on your settings, Apple may share app usage and crash reports with us. If you use <a href="https://testflight.apple.com/">TestFlight</a>, Apple can also share beta diagnostics and any feedback you send. Your email provider, sharing destinations and external websites follow their own privacy policies.</p>
+
+<h2>This website</h2>
+<p>GitHub Pages hosts this site and logs visitor IP addresses for security. See the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub General Privacy Statement</a>. These pages contain no advertising, analytics scripts or contact forms. We update the date above when we revise this policy.</p>
 </main>
 <footer class="footer"><p>The Bridge Room · For iPhone and iPad</p><nav aria-label="Footer navigation"><a href="support.html">Support</a><a href="privacy.html">Privacy</a><a href="mailto:artful.skates_4j@icloud.com">Contact</a></nav></footer>
 </body>
